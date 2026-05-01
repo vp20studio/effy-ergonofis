@@ -1,50 +1,44 @@
-/* ===== Fonts: Freigeist XCon (from EffyDesk CDN) ===== */
+/* ===== Fonts: Self-hosted ===== */
 @font-face {
   font-family: 'Freigeist XCon';
   font-weight: 400;
   font-style: normal;
-  src: url('https://effydesk.com/cdn/shop/t/106/assets/font-Freigeist-XConRegular.woff2?v=151549411723128237651764675920') format('woff2'),
-       url('https://effydesk.com/cdn/shop/t/106/assets/font-Freigeist-XConRegular.woff?v=98442180619725644791764675920') format('woff');
+  src: url('fonts/font-Freigeist-XConRegular.woff2') format('woff2');
 }
 
 @font-face {
   font-family: 'Freigeist XCon';
   font-weight: 500;
   font-style: normal;
-  src: url('https://effydesk.com/cdn/shop/t/106/assets/font-Freigeist-XConMedium.woff2?v=94058851322835679051764675920') format('woff2'),
-       url('https://effydesk.com/cdn/shop/t/106/assets/font-Freigeist-XConMedium.woff?v=78499500998079380341764675920') format('woff');
+  src: url('fonts/font-Freigeist-XConMedium.woff2') format('woff2');
 }
 
-/* Lexend Deca (from EffyDesk CDN) */
 @font-face {
   font-family: 'Lexend Deca';
   font-weight: 300;
   font-style: normal;
-  src: url('https://effydesk.com/cdn/shop/t/106/assets/font-LexendDeca-Light.woff2?v=77924312791833480221764675920') format('woff2'),
-       url('https://effydesk.com/cdn/shop/t/106/assets/font-LexendDeca-Light.woff?v=60580066457385792591764675920') format('woff');
+  src: url('fonts/font-LexendDeca-Light.woff2') format('woff2');
 }
 
 @font-face {
   font-family: 'Lexend Deca';
   font-weight: 400;
   font-style: normal;
-  src: url('https://effydesk.com/cdn/shop/t/106/assets/font-LexendDeca-Regular.woff2?v=35508129538502869351764675920') format('woff2'),
-       url('https://effydesk.com/cdn/shop/t/106/assets/font-LexendDeca-Regular.woff?v=84328405019817965361764675920') format('woff');
+  src: url('fonts/font-LexendDeca-Regular.woff2') format('woff2');
 }
 
 @font-face {
   font-family: 'Lexend Deca';
   font-weight: 500;
   font-style: normal;
-  src: url('https://effydesk.com/cdn/shop/t/106/assets/font-LexendDeca-Medium.woff2?v=92812449615052648991764675920') format('woff2');
+  src: url('fonts/font-LexendDeca-Medium.woff2') format('woff2');
 }
 
 @font-face {
   font-family: 'Lexend';
   font-weight: 600;
   font-style: normal;
-  src: url('https://effydesk.com/cdn/shop/t/106/assets/font-Lexend-SemiBold.woff2?v=110235338559631270021764675920') format('woff2'),
-       url('https://effydesk.com/cdn/shop/t/106/assets/font-Lexend-SemiBold.woff?v=91829487552405019731764675920') format('woff');
+  src: url('fonts/font-Lexend-SemiBold.woff2') format('woff2');
 }
 
 /* ===== Reset & Base ===== */
